@@ -1,0 +1,115 @@
+@media only screen and (max-width: 1024px) {
+    .makeStyles-statefilter-17 {
+        padding: 0 !important;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    #unmber-filter {
+        position: relative;
+    }
+
+    #unmber-filter span {
+        width: 20%;
+    }
+
+
+
+    .css-1v4yp36-MuiFormControl-root-MuiTextField-root {
+        width: unset !important;
+    }
+
+    .makeStyles-select_input-16 {
+        max-width: 65% !important;
+    }
+
+    .makeStyles-select_filter-13 {
+        justify-content: flex-end;
+    }
+
+    #select-filter span {
+        margin-left: 2vw;
+    }
+
+    /* #select-filter {
+        display: block;
+    } */
+}
+
+@media only screen and (max-width: 320px) {
+    #grade {
+        padding-bottom: 2%;
+    }
+
+    #label {
+        position: absolute;
+        top: -10px;
+        right: 0;
+    }
+
+    .css-18qmkj3 {
+        position: relative;
+    }
+
+    #button-filter {
+        flex-wrap: wrap;
+    }
+
+    .makeStyles-button_filter-11 {
+        width: 45% !important;
+        margin-bottom: 5px !important;
+    }
+
+    #input-filter {
+        display: block;
+    }
+
+    #unmber-filter {
+        width: 100%;
+    }
+
+
+    #unmber-filter div {
+        width: 20%;
+    }
+
+    #unmber-filter div div {
+        width: 100%;
+    }
+
+    #unmber-filter button {
+        width: 17%
+    }
+
+    .makeStyles-select_filter-13 {
+        width: 100% !important;
+    }
+
+    .makeStyles-statefilter-17 {
+        margin: 0;
+        padding: 0;
+    }
+
+    .css-vqgml8 {
+        margin: 0 !important;
+    }
+
+    #select-filter {
+        justify-content: start;
+    }
+
+    .makeStyles-statefilter-17 {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    #button-filter button:nth-child(3) {
+        margin: 0 !important;
+    }
+
+    #select-filter span {
+        margin-left: 2vw;
+    }
+
+    #input-filter div:first-child {}
+}
